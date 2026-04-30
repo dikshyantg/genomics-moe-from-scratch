@@ -1,0 +1,30 @@
+seed: 42
+
+dataset:
+  csv_path: data/synthetic_expression.csv
+  label_column: label
+  sample_id_column: sample_id
+  test_size: 0.2
+  batch_size: 64
+
+model:
+  type: moe
+  input_dim: 1000
+  hidden_dim: 512
+  num_classes: 5
+  num_experts: 8
+  top_k: 2
+  dropout: 0.1
+
+training:
+  epochs: 30
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  device: auto
+
+outputs:
+  output_dir: outputs
+  checkpoint_name: best_model.pt
+  expert_usage_name: expert_usage.npy
+  expert_usage_by_class_name: expert_usage_by_class.csv
+  label_mapping_name: label_mapping.json

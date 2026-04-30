@@ -1,0 +1,7 @@
+{
+  "Brain_like": 0,
+  "Epithelial_like": 1,
+  "Immune_like": 2,
+  "Liver_like": 3,
+  "Muscle_like": 4
+}
